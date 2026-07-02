@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Skills</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    
+    <style>
+       
+        :root {
+            --bg-color: #0c0f12;       
+            --text-main: #ffffff;     
+            --text-muted: #a0a5b0;     
+            --accent-color: #b74b4b;   
+            --card-bg: #161a20;        
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text-main);
+        }
+
+        .skills-section {
+            padding: 80px 10%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        
+        .section-header h2 span {
+            color: var(--accent-color);
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 1rem;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .skill-card {
+            background-color: var(--card-bg);
+            border: 1px solid rgba(181, 101, 118, 0.1); /* Subtle pink tint border */
+            border-radius: 12px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        
+        .skill-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+            box-shadow: 0 10px 25px rgba(181, 101, 118, 0.08);
+        }
+
+        .skill-icon {
+            font-size: 3rem;
+            color: var(--accent-color);
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .skill-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .skill-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        
+        @media (max-width: 768px) {
+            .skills-section {
+                padding: 50px 5%;
+            }
+            .section-header h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="skills-section" id="skills">
+        <div class="section-header">
+            <h2>Technical <span>Skills</span></h2>
+            <p>A showcase of my core programming expertise and development frameworks.</p>
+        </div>
+
+        <div class="skills-grid">
+            <!-- Skill 1: Frontend Web Development -->
+            <div class="skill-card">
+                <div class="skill-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                <h3>Frontend Web Dev</h3>
+                <p>Building responsive, user-friendly, and interactive web interfaces using HTML5, CSS3, modern JavaScript, and UI styling techniques.</p>
+            </div>
+
+            <!-- Skill 2: Python -->
+            <div class="skill-card">
+                <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+                <h3>Python Programming</h3>
+                <p>Writing clean, efficient, and logical code. Experienced in automation scripting, data structures, and back-end logic integration.</p>
+            </div>
+
+            <!-- Skill 3: C Programming -->
+            <div class="skill-card">
+                <div class="skill-icon"><i class="devicon-c-plain"></i></div>
+                <h3>C Programming</h3>
+                <p>Strong foundation in low-level concepts, memory management, pointers, and algorithm design for high-performance computing tasks.</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
